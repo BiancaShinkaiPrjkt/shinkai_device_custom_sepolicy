@@ -8,3 +8,6 @@ allow system_app system_userdir_file:file r_file_perms;
 
 # AppLock
 allow system_app app_lock_service:service_manager find;
+
+# PowerInsight
+allow system_app power_insight_service:service_manager find;

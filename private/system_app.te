@@ -11,3 +11,6 @@ allow system_app app_lock_service:service_manager find;
 
 # PowerInsight
 allow system_app power_insight_service:service_manager find;
+
+# NFC static UID emulation
+set_prop(system_app, nfc_prop)

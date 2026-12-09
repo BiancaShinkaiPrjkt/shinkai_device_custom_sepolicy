@@ -1,0 +1,2 @@
+# Allow init to read and acknowledge Bianca NFC transit bridge props
+set_prop(init, bianca_nfc_prop)

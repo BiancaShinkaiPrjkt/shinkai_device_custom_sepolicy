@@ -9,5 +9,11 @@ allow system_app system_userdir_file:file r_file_perms;
 # AppLock
 allow system_app app_lock_service:service_manager find;
 
+# NFC static UID emulation
+set_prop(system_app, nfc_prop)
+
+# Bianca NFC Access Card universal NCI transit bridge
+set_prop(system_app, bianca_nfc_prop)
+
 # PowerInsight
 allow system_app power_insight_service:service_manager find;

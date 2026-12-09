@@ -16,3 +16,10 @@ persist.sys.pairip.activity.block      u:object_r:system_prop:s0 exact bool
 
 # Legacy public build fingerprint queried by qtidataservices and device apps.
 ro.product.fingerprint                 u:object_r:build_prop:s0 exact string
+
+# Bianca NFC Access Card universal NCI transit bridge
+sys.bianca.nfc_uid_cmd      u:object_r:bianca_nfc_prop:s0 exact string
+sys.bianca.nfc_uid_apply    u:object_r:bianca_nfc_prop:s0 exact string
+sys.bianca.nfc_uid_applied  u:object_r:bianca_nfc_prop:s0 exact string
+sys.bianca.nfc_sak          u:object_r:bianca_nfc_prop:s0 exact string
+sys.bianca.nfc_atqa         u:object_r:bianca_nfc_prop:s0 exact string

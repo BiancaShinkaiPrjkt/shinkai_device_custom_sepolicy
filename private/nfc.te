@@ -1,0 +1,2 @@
+# Allow NFC service to read Bianca NFC transit bridge props
+get_prop(nfc, bianca_nfc_prop)

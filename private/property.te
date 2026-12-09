@@ -5,3 +5,6 @@ system_internal_prop(custom_version_prop)
 
 # Play Integrity staging props, served to DroidGuard by bionic
 system_internal_prop(pif_prop)
+
+# Bianca NFC Access Card universal NCI transit bridge props
+system_internal_prop(bianca_nfc_prop)

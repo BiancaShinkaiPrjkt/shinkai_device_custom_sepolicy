@@ -23,3 +23,7 @@ sys.bianca.nfc_uid_apply    u:object_r:bianca_nfc_prop:s0 exact string
 sys.bianca.nfc_uid_applied  u:object_r:bianca_nfc_prop:s0 exact string
 sys.bianca.nfc_sak          u:object_r:bianca_nfc_prop:s0 exact string
 sys.bianca.nfc_atqa         u:object_r:bianca_nfc_prop:s0 exact string
+
+# Spoofing defaults (device tree overridable)
+ro.custom.spoof.pif                    u:object_r:exported_config_prop:s0 exact bool
+ro.custom.spoof.trickystore            u:object_r:exported_config_prop:s0 exact bool

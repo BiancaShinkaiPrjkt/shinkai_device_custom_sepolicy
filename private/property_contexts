@@ -27,3 +27,6 @@ sys.bianca.nfc_atqa         u:object_r:bianca_nfc_prop:s0 exact string
 # Spoofing defaults (device tree overridable)
 ro.custom.spoof.pif                    u:object_r:exported_config_prop:s0 exact bool
 ro.custom.spoof.trickystore            u:object_r:exported_config_prop:s0 exact bool
+
+# A2DP software sharing
+bluetooth.a2dp.software_sharing          u:object_r:bluetooth_a2dp_offload_prop:s0 exact bool

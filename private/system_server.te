@@ -15,3 +15,6 @@ allow system_server sysfs_batteryinfo:file r_file_perms;
 
 # TrickyStore certificate post-processor (registered by system_server, used by keystore)
 add_service(system_server, trickystore_cert_processor_service);
+
+# A2DP software sharing
+get_prop(system_server, bluetooth_a2dp_offload_prop)
